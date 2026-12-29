@@ -30,4 +30,5 @@ including Wine environments.
 
 - Wine: <https://media.codeweavers.com/pub/crossover/website/images/pages/wine/the-wine-project-logo-web-2020-01.png>
 - Proton: <https://upload.wikimedia.org/wikipedia/commons/b/b1/ProtonLogo.jpg>
+- Razer: <https://github.com/simple-icons/simple-icons/blob/develop/icons/razer.svg> (CC0 1.0)
 - Bundled PNG fallbacks: official Wine project mark and the Wikimedia Commons Proton mark.
